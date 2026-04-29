@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .glitch-text {
+    animation: glitch 1s linear infinite;
+  }
+
+  @keyframes glitch {
+    0% { transform: translate(0); text-shadow: 2px 0 cyan, -2px 0 magenta; }
+    20% { transform: translate(-2px, 2px); text-shadow: 2px 0 cyan, -2px 0 magenta; }
+    40% { transform: translate(-2px, -2px); text-shadow: -2px 0 cyan, 2px 0 magenta; }
+    60% { transform: translate(2px, 2px); text-shadow: 2px 0 cyan, -2px 0 magenta; }
+    80% { transform: translate(2px, -2px); text-shadow: -2px 0 cyan, 2px 0 magenta; }
+    100% { transform: translate(0); text-shadow: 2px 0 cyan, -2px 0 magenta; }
+  }
+}
